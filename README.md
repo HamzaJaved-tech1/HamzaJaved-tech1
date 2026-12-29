@@ -47,10 +47,6 @@ The bank's retail mobile app, live on iOS and Android. I have worked on it as a 
 
 These are private, but I'm happy to walk you through how they work.
 
-### 💻 Open code
-
-- [**law-firm-backend**](https://github.com/HamzaJaved-tech1/law-firm-backend): NestJS authentication service with JWT, MongoDB, RabbitMQ and Docker
-- [**tax-calculator**](https://github.com/HamzaJaved-tech1/tax-calculator): annual and monthly tax calculator in Next.js and TypeScript ([live demo](https://tax-calculator-seven.vercel.app))
 
 ## Tech stack
 
